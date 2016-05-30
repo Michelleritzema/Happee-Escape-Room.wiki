@@ -12,4 +12,4 @@ Sander de Leng&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://github.com/Michelleritzema/Happee-Escape-Room/blob/master/Images/Team_Foto.jpg" width="530">
 
 ## Wiki onderdelen
-[Escape room spel](https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room-spel)
+[Escape room](https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room-spel)
