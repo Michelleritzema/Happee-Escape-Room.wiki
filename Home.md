@@ -14,5 +14,7 @@ Vera Pronk
 Jessica Maarleveld
 Karina Boer
 
-[[/Images/Team_Foto.jpg|alt=Happee team foto]]
+[[blob/master/Images/Team_Foto.jpg]]
+
+[[/blob/master/Images/Team_Foto.jpg|alt=Happee team foto]]
 ![Happee team foto](/Images/Team_Foto.jpg)
