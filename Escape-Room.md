@@ -1,0 +1,1 @@
+<img src="https://github.com/Michelleritzema/Happee-Escape-Room/blob/master/Images/EscapeRoomFront.png" width="800">
