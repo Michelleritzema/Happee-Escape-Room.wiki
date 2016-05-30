@@ -1,0 +1,1 @@
+<img src="https://github.com/Michelleritzema/Happee-Escape-Room/blob/master/Images/Logo_Init.png" width="80">&nbsp;&nbsp;&nbsp;<span>&copy; Happee, 2016</span>
