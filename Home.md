@@ -5,15 +5,15 @@ Dit is de wiki voor het virtuele escape room spel *iNit*. iNit biedt middelbare 
 Dit software pakket is ontwikkeld in opdracht van de Gemeente Rotterdam.<br />Het spel is ontworpen en uitgewerkt door het multidisciplinaire team Happee, bestaande uit de volgende leden:
 
 #### Informatica
-Michelle Ritzema
+Michelle Ritzema</br>
 Sander de Leng
 
 #### CMD
-Jill de Bokx
+Jill de Bokx</br>
 Vera Pronk
 
 #### Communicatie
-Jessica Maarleveld
+Jessica Maarleveld</br>
 Karina Boer
 
 <img src="https://github.com/Michelleritzema/Happee-Escape-Room/blob/master/Images/Team_Foto.jpg" width="530">
