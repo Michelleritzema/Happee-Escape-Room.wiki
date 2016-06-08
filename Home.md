@@ -17,6 +17,3 @@ Jessica Maarleveld<br />
 Karina Boer
 
 <img src="https://github.com/Michelleritzema/Happee-Escape-Room/blob/master/Images/Team_Foto.jpg" width="530">
-
-## Wiki onderdelen
-[Escape room](https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room)
