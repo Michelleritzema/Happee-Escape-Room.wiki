@@ -1,4 +1,4 @@
-# My menu
+# Wiki navigation
 * [Home][home]
 * [Requirements][requirements]
 * [Escape room][escaperoom]
