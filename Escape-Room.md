@@ -5,3 +5,4 @@ Bij het starten van het spel wordt allereerst aan het team de spelregels uitgele
 
 ## Tijdens het spel
 Als het team klaar is met het lezen van de spelregels en het instellen van de teamnaam, kan het spel begonnen worden.
+Tijdens het spel is het de bedoeling om de escape room te ontsnappen binnen de aangegeven tijd. De tijd kan worden aangegeven door de scholen zodat de scholen op deze manier zelf de moeilijkheid kunnen bepalen.
