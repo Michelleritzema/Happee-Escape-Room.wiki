@@ -12,7 +12,7 @@
 [home]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki
 [requirements]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
 [requirementshardware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
-[requirementssoftware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
+[requirementssoftware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Software-Requirements
 [escaperoom]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
 [systeem]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
 [server]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
