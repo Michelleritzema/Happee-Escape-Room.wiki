@@ -22,4 +22,5 @@ Deze game werkt met de Oculus Rift en de Leap Motion voor de optimale 3D ervarin
 **USB Ports**USB 2.0 port<br />
 **Other**Internet connection
 
+
 > *Bron: [Leap Motion](https://support.leapmotion.com/entries/39315178-What-are-the-system-requirements-)*
