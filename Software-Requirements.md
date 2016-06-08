@@ -2,8 +2,8 @@ Om voor dit project te programmeren zijn er meerdere software producten en depen
 Deze zijn:
 * Visual Studio
 * Unity
-** Leap Motion Unity Orion
-** Oculus Rift for Unity
+* Leap Motion Unity Orion
+* Oculus Rift for Unity
 * Blender
 * Git
 * Notepad++
