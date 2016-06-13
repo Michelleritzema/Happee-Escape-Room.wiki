@@ -7,6 +7,8 @@ Deze zijn:
 * Oculus Rift for Unity
 * Blender
 * Git
+* MySQL
+* TeamCity
 * Notepad++
 * Xampp
 * R + RStudio
