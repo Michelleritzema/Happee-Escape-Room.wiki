@@ -8,5 +8,5 @@ Als het team klaar is met het lezen van de spelregels en het instellen van de te
 Tijdens het spel is het de bedoeling om uit de escape room te ontsnappen binnen de aangegeven tijd. Dit kan gedaan worden door puzzels op te lossen. Een escape room bestaat uit vier puzzelkamers, dit is zelf in te stellen bij het bouwen van de game. Ook de tijd kan worden aangegeven, om de moeilijkheidsgraad te verhogen of verlagen.
 
 ## Aan de slag
-Op onze website kan zelf een escape room spel samengesteld worden.
-[Bouw een escape room](http://145.24.222.121/game.php)
+Op onze website kan zelf een escape room spel samengesteld worden.<br />
+<a href="http://145.24.222.121/game.php" target="_blank">Bouw een escape room</a>
