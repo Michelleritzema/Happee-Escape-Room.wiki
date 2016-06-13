@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Michelleritzema/Happee-Escape-Room/master/Images/SoftwareBanner.png" width="500">
+# <img src="https://raw.githubusercontent.com/Michelleritzema/Happee-Escape-Room/master/Images/SoftwareBanner.png" width="800">
 
 Om de game executable te kunnen draaien is ten minste nodig:
 * [Leap Motion](https://www.leapmotion.com/)
