@@ -4,7 +4,7 @@ Deze game werkt met de Oculus Rift en de Leap Motion voor de optimale 3D ervarin
 
 ## Aanbevolen PC specificaties
 ### Oculus Rift
-**OS**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Windows 7 SP1 64 bit or nieuwer<br />
+**OS**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Windows 7 SP1 64 bit or nieuwer<br />
 **Video kaart**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NVIDIA GTX 970 / AMD R9 290 equivalent of hoger<br />
 **CPU**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Intel i5-4590 equivalent or hoger<br />
 **USB Ports**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3x USB 3.0 poorten plus 1x USB 2.0 poort<br />
@@ -16,11 +16,11 @@ Deze game werkt met de Oculus Rift en de Leap Motion voor de optimale 3D ervarin
 > *Bron: [Oculus Rift | Oculus](https://www.oculus.com/en-us/rift/)*
 
 ### Leap Motion
-**OS**Windows® 7+ or Mac® OS X 10.7+<br />
-**CPU**AMD Phenom™ II or Intel® Core™ i3/i5/i7 processor<br />
-**Memory**2 GB RAM<br />
-**USB Ports**USB 2.0 port<br />
-**Other**Internet connection
+**OS**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Windows® 7+ or Mac® OS X 10.7+<br />
+**CPU**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;AMD Phenom™ II or Intel® Core™ i3/i5/i7 processor<br />
+**Memory**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 GB RAM<br />
+**USB Ports**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;USB 2.0 port<br />
+**Other**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Internet connection
 
 
 > *Bron: [Leap Motion](https://support.leapmotion.com/entries/39315178-What-are-the-system-requirements-)*
