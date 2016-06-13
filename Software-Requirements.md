@@ -3,7 +3,6 @@
 Om de game executable te kunnen draaien is ten minste nodig:
 * [Leap Motion](https://www.leapmotion.com/)
 * [Oculus Rift Runtime](https://developer.oculus.com/downloads/)
-* [Unity](https://unity3d.com/)
 
 Om voor dit project te programmeren, zijn er meerdere software producten en dependencies nodig. 
 Deze zijn:
@@ -14,6 +13,7 @@ Deze zijn:
 * [Plotly](https://plot.ly/)
 * [RStudio](https://www.rstudio.com/)
 * [TeamCity](https://www.jetbrains.com/teamcity/)
+* [Unity](https://unity3d.com/)
 * [Unity Orion](https://developer.leapmotion.com/documentation/unity/index.html?proglang=unity)
 * [Visual Studio](https://www.visualstudio.com/)
 * [Xampp](https://www.apachefriends.org/index.html)
