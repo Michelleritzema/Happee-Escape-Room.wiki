@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Michelleritzema/Happee-Escape-Room/master/Images/unity.jpg" width="150" height="120">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/Michelleritzema/Happee-Escape-Room/master/Images/leap.png"width="150" height="120">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/Michelleritzema/Happee-Escape-Room/master/Images/vs.png" width="150" height="120">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/Michelleritzema/Happee-Escape-Room/master/Images/blender_logo_socket.png" width="150" height="120">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/Michelleritzema/Happee-Escape-Room/master/Images/Rstudio.png" width="150" height="120">
+# <img src="https://raw.githubusercontent.com/Michelleritzema/Happee-Escape-Room/master/Images/SoftwareBanner.png" width="500">
 
 Om de game executable te kunnen draaien is ten minste nodig:
 * [Leap Motion](https://www.leapmotion.com/)
