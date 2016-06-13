@@ -1,4 +1,5 @@
-De website bestaat uit drie onderdelen: de homepage, de (high)score pagina en de game pagina.
+De website bestaat uit drie onderdelen: de homepage, de (high)score pagina en de game pagina.<br />
+[Init website](http://145.24.222.121/)
 
 #### Scores
 ...
