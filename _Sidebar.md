@@ -15,6 +15,6 @@
 [requirementshardware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Hardware-Requirements
 [requirementssoftware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Software-Requirements
 [systeem]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/System
-[server]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Server-System
-[website]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Website-System
-[installgame]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Game-System
+[server]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Opzetten-Server
+[website]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Website
+[installgame]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Installatie-Game
