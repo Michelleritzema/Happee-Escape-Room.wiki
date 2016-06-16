@@ -8,4 +8,6 @@ In totaal zullen er vijf bestanden nodig zijn om een zip te kunnen genereren, wa
 Voor het build script is het belangrijk dat de TeamCity server de bestanden op de juiste plek zet. Als dit niet het geval is, kan er geen zip gevormd worden.
 
 ### Statistieken analyse
-...
+De statistieken worden gemaakt door middel van R. In R studio is de barplot diagram gemaakt door gebruik te maken van de library ggplot2, hiermee is het mogelijk om een overzichtelijke barplot diagram te maken vanuit een geïmporteerde csv file waarin de data staat. vervolgens wordt de ggplot diagram omgezet in een gpplotly diagram, dit is een onderdeel van plotly. Plotly gebruiken we om de diagram op de website te zetten. 
+
+Door middel van een lineare regressie is het ook mogelijk een voorspelling te maken van de eindtijd op basis van de drie tussentijden. 
